@@ -1,5 +1,7 @@
 # Color Stack
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Color-Stack/)**
+
 A hyper-casual color-sorting puzzle built in Unity. Select colored plates/cards and shift them into matching color stacks, clearing each level by grouping every tint correctly.
 
 ## Gameplay / Features
